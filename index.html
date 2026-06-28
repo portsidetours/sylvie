@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portside Tours – Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0d1f2d;
+      --surface: #132536;
+      --accent:  #5eb8c8;
+      --text:    #e8f0f4;
+      --muted:   #7a9aac;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background-color: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+    }
+
+    .card {
+      text-align: center;
+      padding: 3.5rem 4rem;
+      background: var(--surface);
+      border-radius: 2px;
+      border-top: 3px solid var(--accent);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .wordmark {
+      font-family: 'DM Serif Display', serif;
+      font-style: italic;
+      font-size: 0.95rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 2.5rem;
+    }
+
+    .divider {
+      width: 2.5rem;
+      height: 1px;
+      background: var(--accent);
+      margin: 0 auto 2.5rem;
+      opacity: 0.5;
+    }
+
+    .contact-email {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(1.3rem, 3vw, 1.75rem);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    .contact-email a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact-email a:hover { color: var(--accent); }
+
+    .contact-phone {
+      font-size: 1.05rem;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+    }
+
+    .contact-phone a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .contact-phone a:hover { color: var(--accent); }
+
+    @media (max-width: 480px) {
+      .card { padding: 2.5rem 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p class="wordmark">Portside Tours</p>
+    <div class="divider"></div>
+    <p class="contact-email">
+      <a href="mailto:sylvie@portsidetours.com">sylvie@portsidetours.com</a>
+    </p>
+    <p class="contact-phone">
+      <a href="tel:+15144007788">514-400-7788</a>
+    </p>
+  </div>
+</body>
+</html>
